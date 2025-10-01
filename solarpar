@@ -1,0 +1,136 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>GRFATIS Y BARFATA</title>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600&display=swap" rel="stylesheet">
+    <style>
+        /* Reset y tipografía */
+        * { margin: 0; padding: 0; box-sizing: border-box; }
+        body { font-family: 'Poppins', sans-serif; background: #f5f5f5; color: #333; }
+        
+        /* Header */
+        header {
+            background: linear-gradient(135deg, #ff6f61, #ffb347);
+            color: white;
+            text-align: center;
+            padding: 60px 20px;
+            animation: fadeIn 1s ease-in-out;
+        }
+        header h1 { font-size: 3em; margin-bottom: 10px; }
+        header p { font-size: 1.2em; }
+
+        /* Animación */
+        @keyframes fadeIn {
+            from { opacity: 0; transform: translateY(-20px); }
+            to { opacity: 1; transform: translateY(0); }
+        }
+
+        /* Navegación */
+        nav {
+            display: flex;
+            justify-content: center;
+            background: #333;
+        }
+        nav a {
+            color: white;
+            padding: 15px 25px;
+            text-decoration: none;
+            text-transform: uppercase;
+            transition: 0.3s;
+        }
+        nav a:hover {
+            background: #ff6f61;
+        }
+
+        /* Secciones */
+        section {
+            max-width: 1000px;
+            margin: 40px auto;
+            padding: 20px;
+            background: white;
+            border-radius: 10px;
+            box-shadow: 0 4px 15px rgba(0,0,0,0.1);
+            animation: fadeIn 1s ease-in-out;
+        }
+        h2 { color: #ff6f61; margin-bottom: 20px; }
+        ul { list-style: square; margin-left: 20px; }
+        
+        /* Botón */
+        .button {
+            display: inline-block;
+            padding: 12px 25px;
+            background: #ff6f61;
+            color: white;
+            border-radius: 8px;
+            text-decoration: none;
+            margin-top: 10px;
+            transition: 0.3s;
+        }
+        .button:hover { background: #ff3b2f; }
+
+        /* Footer */
+        footer {
+            text-align: center;
+            padding: 25px;
+            background: #333;
+            color: white;
+            margin-top: 40px;
+        }
+
+        /* Responsivo */
+        @media(max-width: 768px) {
+            header h1 { font-size: 2.2em; }
+            nav { flex-direction: column; }
+            nav a { text-align: center; }
+        }
+    </style>
+</head>
+<body>
+
+<header>
+    <h1>GRFATIS Y BARFATA</h1>
+    <p>Soluciones rápidas y económicas para tu negocio</p>
+</header>
+
+<nav>
+    <a href="#inicio">Inicio</a>
+    <a href="#servicios">Servicios</a>
+    <a href="#nosotros">Nosotros</a>
+    <a href="#contacto">Contacto</a>
+</nav>
+
+<section id="inicio">
+    <h2>Bienvenido</h2>
+    <p>Somos tu aliado para soluciones económicas y eficientes. Ofrecemos calidad y rapidez, todo adaptado a tu presupuesto.</p>
+    <a href="#contacto" class="button">Contáctanos</a>
+</section>
+
+<section id="servicios">
+    <h2>Servicios</h2>
+    <ul>
+        <li>Servicio 1: Económico y confiable</li>
+        <li>Servicio 2: Atención rápida y personalizada</li>
+        <li>Servicio 3: Adaptado a tus necesidades</li>
+    </ul>
+</section>
+
+<section id="nosotros">
+    <h2>Sobre Nosotros</h2>
+    <p>Somos un equipo joven y dinámico que busca ayudar a pequeñas y medianas empresas a crecer, ofreciendo soluciones baratas pero efectivas.</p>
+</section>
+
+<section id="contacto">
+    <h2>Contacto</h2>
+    <p>Email: contacto@grfatisybarfata.com</p>
+    <p>Teléfono: +123 456 7890</p>
+    <p>Dirección: Calle Ficticia 123, Ciudad, País</p>
+</section>
+
+<footer>
+    <p>&copy; 2025 GRFATIS Y BARFATA. Todos los derechos reservados.</p>
+</footer>
+
+</body>
+</html>
